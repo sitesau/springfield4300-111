@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1162,
+  "structure": "umbrella",
+  "slug": "springfield4300-111",
+  "project": "business-directory-springfield-red-flags-66c2f67d8f3c77f226076d",
+  "parent_t1_ref": "springfield4300-155",
+  "node_role": "feeder",
+  "money_target": "springfield4300.com.au",
+  "primary_kw": "business directory springfield red flags",
+  "intended_url": "https://sitesau.github.io/springfield4300-111/",
+  "tier": "T2",
+  "writeback_nonce": "a8786cc1196a3a6f",
+  "links": [
+    {
+      "target_url": "https://sites-e470-2.web.app/business-directory-springfield-beginner-guide-630821d5cbb61e8d6/",
+      "anchor": "a guide to business directory springfield beginner guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
